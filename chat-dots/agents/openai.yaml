@@ -1,0 +1,4 @@
+interface:
+  display_name: "对话圆点"
+  short_description: "原位显示消息圆点，红色标附件，绿色标阅读位置，悬停预览并点击跳转"
+  default_prompt: "用 $chat-dots 把这条对话左边的短线显示成圆点。"
